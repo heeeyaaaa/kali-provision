@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repo has moved to [github.com/NameNotMine/kali-provision](https://github.com/NameNotMine/kali-provision).** I got locked out of this account (heeeyaaaa), so this copy is no longer updated. Blog: https://heeeyaaa.pages.dev
+
 # kali-provision
 
 Reproduce a fully-tooled Kali workstation from scratch -- either build a brand new
